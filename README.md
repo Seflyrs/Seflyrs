@@ -52,7 +52,11 @@ Estudiante de **Ingeniería Empresarial y de Sistemas** en la **Universidad Cien
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 
 **Herramientas y productividad**
 
@@ -90,8 +94,8 @@ Estudiante de **Ingeniería Empresarial y de Sistemas** en la **Universidad Cien
 
 | Proyecto | Enfoque y tecnologías | Estado |
 | :--- | :--- | :--- |
-| **Pipeline ETL y análisis de datos ODS (ONU)** | Extracción, transformación y análisis de datos con Python, `pandas` y PyTorch en Google Colab. | Proyecto académico · Repositorio en preparación |
-| **Base de datos transaccional `sumatech_db` y modelo relacional** | Diseño e implementación en SQL Server (T-SQL) y proyecto relacional en MySQL 8.0. | Proyecto académico · Repositorio en preparación |
+| **Análisis de datos ODS 4 y 15** | Limpieza y proyección al 2030 de datos de la ONU en Python (Google Colab). | Proyecto académico · Repositorio en preparación |
+| **Bases de datos relacionales** | Diseño e implementación de proyecto relacional en MySQL 8.0 y consultas en SQL Server (T-SQL). | Proyecto académico · Repositorio en preparación |
 | **Infraestructura LAMP y despliegue en la nube** | Arquitectura LAMP (caso Minera Andina del Sur S.A.C.) y despliegue de web app Python en Azure (`my-app-dylan-01`). | Proyecto académico · Repositorio en preparación |
 | **Arquitectura TI y contabilidad gerencial** | Evaluación integral de arquitectura tecnológica y análisis gerencial (caso Andes Kola). | Proyecto académico · Repositorio en preparación |
 
@@ -120,3 +124,4 @@ Estudiante de **Ingeniería Empresarial y de Sistemas** en la **Universidad Cien
 [![Correo](https://img.shields.io/badge/Escribir_por_correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dylb1824@gmail.com)
 
 </div>
+```[cite: 1, 2, 18]
