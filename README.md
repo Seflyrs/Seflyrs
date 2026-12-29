@@ -103,16 +103,16 @@ Estudiante de **Ingeniería Empresarial y de Sistemas** en la **Universidad Cien
 
 ## Estadísticas de GitHub
 
-<!-- Las métricas se actualizan automáticamente a medida que subas commits y repositorios públicos en Seflyrs -->
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Seflyrs&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub de Seflyrs" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seflyrs&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados por Seflyrs" />
-</p>
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Seflyrs&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones de Seflyrs" />
 </p>
+
+<!-- Si luego quieres volver a probar las otras tarjetas cuando el servidor no esté saturado, descomenta esto:
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Seflyrs&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de GitHub de Seflyrs" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Seflyrs&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados por Seflyrs" />
+</p>
+-->
 
 ---
 
@@ -124,4 +124,4 @@ Estudiante de **Ingeniería Empresarial y de Sistemas** en la **Universidad Cien
 [![Correo](https://img.shields.io/badge/Escribir_por_correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dylb1824@gmail.com)
 
 </div>
-```[cite: 1, 2, 18]
+```[cite: 1, 2, 18, 21]
